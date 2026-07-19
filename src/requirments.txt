@@ -1,6 +1,14 @@
-django==2.2
-PyMySQL==1.0.2
-captcha==0.2
-pyecharts==2.0.1
-django-simple-captcha==0.5.17
-cryptography==3.4.8
+# Django personal finance ledger - runtime dependencies
+# Target runtime: Python 3.11 + MySQL 8
+# Notes: unified on Django 4.2 LTS (officially supports Python 3.8-3.12).
+#   - OAProject/urls.py replaced the Django-4-removed url() with re_path()
+#   - django-simple-captcha bumped to a Django-4.2-compatible release
+#   - Pillow added (runtime dependency of django-simple-captcha)
+#   - cryptography lets PyMySQL use MySQL 8 caching_sha2_password auth
+
+Django==4.2.16
+PyMySQL==1.1.1
+django-simple-captcha==0.6.0
+Pillow==10.4.0
+pyecharts==2.0.5
+cryptography==43.0.1
