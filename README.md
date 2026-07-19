@@ -2,8 +2,15 @@
 
 _记录收入与支出，并用图表查看账本变化_
 
+<p align="center">
+  <img src="assets/images/icon/project-icon.png" alt="个人理财项目图标" width="96">
+</p>
+
+![个人理财管理系统](assets/images/readme/banner.png)
+
 [项目定位](#项目定位) · [功能](#功能) · [快速开始](#快速开始) ·
-[架构](#架构) · [演示资产](#演示资产) · [文档](#文档)
+[架构](#架构) · [主流程](#主流程) · [目录结构](#目录结构) ·
+[演示资产](#演示资产) · [README 预览](#readme-本地预览) · [文档](#文档)
 
 ## 项目定位
 
@@ -20,6 +27,8 @@ Agent 约定、深度分析、README 预览壳和资产目录。
 | 记账 | 新增收入、支出、借入和借出 |
 | 账单 | 列表、备注搜索、分页、编辑和删除 |
 | 统计 | 近 15 天柱状图与饼图 |
+
+![功能概览](assets/images/readme/features.png)
 
 ## 当前边界
 
@@ -56,6 +65,8 @@ python manage.py runserver
 
 ## 架构
 
+![系统架构](assets/images/readme/architecture.png)
+
 ```text
 Browser
   -> Django URL routes
@@ -66,6 +77,10 @@ Browser
 
 前端：服务端 Django Template，混用 Bootstrap 2/4、jQuery 与 ECharts
 
+### 技术栈
+
+![技术栈](assets/images/readme/tech-stack.png)
+
 ## 主流程
 
 1. 访问登录页，通过自定义 Users 表完成 Session 登录
@@ -74,9 +89,20 @@ Browser
 4. 聚合最近 15 天记录并渲染柱状图与饼图
 5. 查看或更新个人资料
 
+![用户主流程](assets/images/readme/workflow.png)
+
+## 目录结构
+
+![仓库目录结构](assets/images/readme/structure.png)
+
 ## 演示资产
 
-交付包没有可确认的产品运行截图。现有登录背景已整理为 `assets/images/readme/source-login-background.jpg`，不能冒充 Showcase。真实截图应在项目跑通后按主链路补拍。
+原始交付的 6 张运行截图已整理到 `assets/images/readme/showcase-01.jpg`
+至 `showcase-06.jpg`。个人资料截图含演示敏感字段，脱敏前不在 README 展示。
+
+![登录页面](assets/images/readme/showcase-01.jpg)
+
+![收支统计](assets/images/readme/showcase-05.jpg)
 
 标准配图契约已写入：
 
@@ -91,6 +117,8 @@ python -m http.server 8801
 
 打开 `http://127.0.0.1:8801/preview-readme.html`。
 这个页面只渲染 README，不是业务产品 Preview。
+
+![README Preview](assets/images/readme/preview-shell.png)
 
 ## 文档
 

@@ -19,13 +19,15 @@
 
 | 文件 | 用途 | 状态 |
 |---|---|---|
-| `banner.png` | README 页首 3:1 横幅 | Prompt 已就绪 |
-| `features.png` | 功能模块总览 | Prompt 已就绪 |
-| `architecture.png` | Django 分层架构 | Prompt 已就绪 |
-| `tech-stack.png` | 技术栈 | Prompt 已就绪 |
-| `workflow.png` | 核心业务链路 | Prompt 已就绪 |
-| `structure.png` | 仓库目录 | Prompt 已就绪 |
-| `showcase-*.jpg` | 实机界面 | 无真实运行截图，保留拍摄契约 |
+| `banner.png` | README 页首 3:1 横幅 | 已落地 |
+| `features.png` | 功能模块总览 | 已落地 |
+| `architecture.png` | Django 分层架构 | 已落地 |
+| `tech-stack.png` | 技术栈 | 已落地 |
+| `workflow.png` | 核心业务链路 | 已落地 |
+| `structure.png` | 仓库目录 | 已落地 |
+| `preview-shell.png` | README Preview 实机截图 | 已落地 |
+| `assets/images/icon/project-icon.png` | 项目图标 | 已落地 |
+| `showcase-*.jpg` | 实机界面 | 6 张原始截图已归位，个人资料截图需脱敏 |
 
 ## 设计语言
 
