@@ -299,7 +299,6 @@ no currency symbol, no coins, no glossy app-store mockup.
 ## 12. 真实截图清理要求
 
 - `showcase-06.jpg` 必须遮盖密码、邮箱和手机号，建议替换为 `••••••`、`demo@example.com`、`138****0000`
-- 其他截图中的 `Python222` 推广字样不要用生图模型凭空重绘
 - 如需裁切，保留页面标题、侧栏和核心内容区，去掉浏览器边缘和无关空白
 - Showcase 必须基于真实页面截图。可以脱敏、裁切和轻度校色，不能用生成图冒充实机界面
 

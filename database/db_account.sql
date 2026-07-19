@@ -268,7 +268,7 @@ CREATE TABLE `oauser_users` (
 /*Data for the table `oauser_users` */
 
 insert  into `oauser_users`(`uid`,`uname`,`upwd`,`usex`,`uemail`,`utel`) values 
-(1,'python222','123456','male','123@qq.com',12343242),
+(1,'demo','123456','male','demo@example.com',12343242),
 (2,'jack','123','male','123@qq.com',32324234);
 
 /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
